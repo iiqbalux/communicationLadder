@@ -38,7 +38,7 @@
               900: '#1A1035',
               700: '#38307A',
               500: '#5A5298',
-              300: '#8A84B4',
+              300: '#6B64A0',
               100: '#C5C2DC',
             }
           },
@@ -189,18 +189,18 @@
 
     /* Comparison table */
     .cmp-table { width:100%; border-collapse:collapse; min-width:660px; }
-    .cmp-table th { padding:16px 14px; font-size:0.8rem; }
-    .cmp-feat { padding:14px 16px; font-size:0.875rem; font-weight:600; color:#4A4266; border-top:1px solid #F0ECFA; }
+    .cmp-table thead th { padding:16px 14px; font-size:0.8rem; }
+    .cmp-feat { text-align:left; padding:14px 16px; font-size:0.875rem; font-weight:600; color:#4A4266; border-top:1px solid #F0ECFA; }
     .cmp-cell { padding:14px 14px; text-align:center; border-top:1px solid #F0ECFA; border-left:1px solid #F0ECFA; }
     .cmp-yes { display:inline-flex; width:22px; height:22px; border-radius:999px; background:#EDE6FF; align-items:center; justify-content:center; }
-    .cmp-no { color:#C9C2E0; font-weight:800; font-size:0.95rem; }
+    .cmp-no { color:#6B64A0; font-weight:800; font-size:0.95rem; }
     .cmp-col-pop { background:#FAF5FF; }
     .cmp-details { border:1px solid #EDE6FF; border-radius:1.75rem; background:#fff; box-shadow:0 2px 8px rgba(26,16,53,0.05),0 10px 34px rgba(123,69,240,0.08); overflow:hidden; }
     .cmp-summary { list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:1.1rem 1.5rem; font-family:'Playpen Sans',sans-serif; font-weight:800; color:#1A1035; font-size:1.02rem; transition:background-color .18s ease; }
     .cmp-summary::-webkit-details-marker { display:none; }
     .cmp-summary:hover { background:#F7F2FF; }
     .cmp-summary:focus-visible { outline:3px solid #FABD20; outline-offset:-3px; }
-    .cmp-sub { display:block; font-size:0.78rem; font-weight:600; color:#8A84B4; margin-top:2px; }
+    .cmp-sub { display:block; font-size:0.78rem; font-weight:600; color:#6B64A0; margin-top:2px; }
     .cmp-chevron { flex-shrink:0; color:#7B45F0; transition:transform .22s ease; }
     .cmp-details[open] .cmp-summary { border-bottom:1px solid #EDE6FF; }
     .cmp-details[open] .cmp-chevron { transform:rotate(180deg); }
@@ -256,7 +256,7 @@
       font-family: 'Inter', sans-serif;
       font-size: 0.68rem;
       font-weight: 600;
-      color: #8A84B4;
+      color: #6B64A0;
       white-space: nowrap;
       letter-spacing: 0.03em;
       display: flex;
@@ -467,7 +467,7 @@
       border-color: #7B45F0;
       box-shadow: 0 0 0 3px rgba(123,69,240,0.12);
     }
-    .form-input::placeholder { color: #8A84B4; }
+    .form-input::placeholder { color: #6B64A0; }
 
     textarea.form-input { resize: vertical; min-height: 120px; }
 
@@ -486,8 +486,8 @@
     }
 
     /* Mobile menu */
-    .mobile-menu { transition: opacity 0.2s ease, transform 0.25s cubic-bezier(0.34,1.56,0.64,1); }
-    .mobile-menu.hidden-menu { opacity: 0; transform: translateY(-8px); pointer-events: none; }
+    .mobile-menu { transition: opacity 0.2s ease, transform 0.25s cubic-bezier(0.34,1.56,0.64,1), visibility 0.2s; }
+    .mobile-menu.hidden-menu { opacity: 0; transform: translateY(-8px); pointer-events: none; visibility: hidden; }
     .mobile-menu.visible-menu { opacity: 1; transform: translateY(0); pointer-events: all; }
 
     /* Bubble touch target */
@@ -538,7 +538,7 @@
     </div>
 
     <!-- Mobile hamburger -->
-    <button id="mobile-toggle" class="md:hidden flex flex-col gap-1.5 p-2 rounded-xl hover:bg-purple-50 transition-colors" aria-label="Menu">
+    <button id="mobile-toggle" class="md:hidden flex flex-col gap-1.5 p-2 rounded-xl hover:bg-purple-50 transition-colors" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
       <span class="w-5 h-0.5 bg-ink-900 rounded-full transition-transform duration-200" id="bar1"></span>
       <span class="w-5 h-0.5 bg-ink-900 rounded-full transition-opacity duration-200" id="bar2"></span>
       <span class="w-5 h-0.5 bg-ink-900 rounded-full transition-transform duration-200" id="bar3"></span>
@@ -791,9 +791,9 @@
           <div class="font-display font-bold text-ink-500 text-xs uppercase tracking-widest mb-3">Specialisms</div>
           <div class="flex flex-wrap gap-2">
             <span class="tag" style="background:#EDE6FF;color:#6A2EE0;">Language delays &amp; disorders</span>
-            <span class="tag" style="background:#FFF8DC;color:#D48F00;">Speech sound therapy</span>
+            <span class="tag" style="background:#FFF8DC;color:#7F5200;">Speech sound therapy</span>
             <span class="tag" style="background:#EDE6FF;color:#6A2EE0;">Early years (2–5)</span>
-            <span class="tag" style="background:#FFF8DC;color:#D48F00;">Parent coaching</span>
+            <span class="tag" style="background:#FFF8DC;color:#7F5200;">Parent coaching</span>
             <span class="tag" style="background:#EDE6FF;color:#6A2EE0;">School-age (5–11)</span>
           </div>
         </div>
@@ -832,7 +832,7 @@
         <p class="text-ink-500 text-sm leading-relaxed">Supporting children whose speech sounds are not developing at the expected rate, including specific speech sound therapy for accurate articulation.</p>
         <div class="mt-5 flex flex-wrap gap-2">
           <span class="tag" style="background:#EDE6FF;color:#6A2EE0;">Ages 2–11</span>
-          <span class="tag" style="background:#FFF8DC;color:#D48F00;">Speech sounds</span>
+          <span class="tag" style="background:#FFF8DC;color:#7F5200;">Speech sounds</span>
         </div>
       </div>
 
@@ -846,7 +846,7 @@
         <p class="text-ink-500 text-sm leading-relaxed">Assessing and treating difficulties with understanding (receptive language) and expressing thoughts and ideas (expressive language) in everyday life.</p>
         <div class="mt-5 flex flex-wrap gap-2">
           <span class="tag" style="background:#EDE6FF;color:#6A2EE0;">Understanding</span>
-          <span class="tag" style="background:#FFF8DC;color:#D48F00;">Expression</span>
+          <span class="tag" style="background:#FFF8DC;color:#7F5200;">Expression</span>
         </div>
       </div>
 
@@ -860,7 +860,7 @@
         <p class="text-ink-500 text-sm leading-relaxed">Practical strategies and parent coaching sessions to encourage and support your child's spoken language development at home and in early years settings.</p>
         <div class="mt-5 flex flex-wrap gap-2">
           <span class="tag" style="background:#EDE6FF;color:#6A2EE0;">Early years</span>
-          <span class="tag" style="background:#FFF8DC;color:#D48F00;">Parent support</span>
+          <span class="tag" style="background:#FFF8DC;color:#7F5200;">Parent support</span>
         </div>
       </div>
     </div>
@@ -901,7 +901,7 @@
           <div class="float-2 absolute top-4 right-4 opacity-80">
             <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><path d="M20 2.5C21.5 8 25 13 31.5 15C25 17 21.5 22 20 27.5C18.5 22 15 17 8.5 15C15 13 18.5 8 20 2.5Z" fill="#F0A800"/></svg>
           </div>
-          <div class="tag mb-3" style="background:rgba(250,189,32,0.25);color:#8A5A00;">Start here</div>
+          <div class="tag mb-3" style="background:rgba(250,189,32,0.25);color:#7F5200;">Start here</div>
           <h3 class="font-display font-black text-xl text-ink-900 mb-1">Initial consultation</h3>
           <p class="text-ink-500 text-sm mb-4">An informal call to see if we're the right fit</p>
           <div class="flex items-end gap-2">
@@ -939,17 +939,17 @@
       <!-- Assessment package -->
       <div class="fade-in hover-card rounded-5xl overflow-hidden relative" style="box-shadow:0 4px 20px rgba(123,69,240,0.15),0 8px 40px rgba(123,69,240,0.10);">
         <!-- Header -->
-        <div class="relative p-6 pb-5" style="background:linear-gradient(140deg,#7B45F0,#9A78F5);">
+        <div class="relative p-6 pb-5" style="background:linear-gradient(140deg,#6A2EE0,#7B45F0);">
           <div style="position:absolute;inset:0;background-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22%3E%3Cfilter id=%22ns1%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.75%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22200%22 height=%22200%22 filter=%22url(%23ns1)%22 opacity=%220.04%22/%3E%3C/svg%3E');pointer-events:none;"></div>
           <div class="float-1 absolute top-4 right-4 opacity-80">
             <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><path d="M20 2.5C21.5 8 25 13 31.5 15C25 17 21.5 22 20 27.5C18.5 22 15 17 8.5 15C15 13 18.5 8 20 2.5Z" fill="#FABD20"/></svg>
           </div>
-          <div class="tag mb-3" style="background:rgba(255,255,255,0.2);color:white;">Most popular</div>
+          <div class="tag mb-3" style="background:rgba(26,16,53,0.22);color:white;">Most popular</div>
           <h3 class="font-display font-black text-xl text-white mb-1">Assessment package</h3>
-          <p class="text-white/75 text-sm mb-4">A comprehensive starting point for every child</p>
+          <p class="text-white text-sm mb-4">A comprehensive starting point for every child</p>
           <div class="flex items-end gap-2">
             <span class="font-display font-black text-4xl text-white" style="letter-spacing:-0.04em;">£165</span>
-            <span class="text-white/70 mb-2 text-sm">one-off</span>
+            <span class="text-white mb-2 text-sm">one-off</span>
           </div>
         </div>
         <!-- Body -->
@@ -988,17 +988,17 @@
       <!-- Intervention plan -->
       <div class="fade-in hover-card rounded-5xl overflow-hidden relative" style="box-shadow:0 4px 20px rgba(123,69,240,0.15),0 8px 40px rgba(123,69,240,0.10);transition-delay:0.1s;">
         <!-- Header -->
-        <div class="relative p-6 pb-5" style="background:linear-gradient(140deg,#7B45F0,#9A78F5);">
+        <div class="relative p-6 pb-5" style="background:linear-gradient(140deg,#6A2EE0,#7B45F0);">
           <div style="position:absolute;inset:0;background-image:url('data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22200%22 height=%22200%22%3E%3Cfilter id=%22ns2%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.75%22 numOctaves=%224%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22200%22 height=%22200%22 filter=%22url(%23ns2)%22 opacity=%220.04%22/%3E%3C/svg%3E');pointer-events:none;"></div>
           <div class="float-3 absolute top-4 right-4 opacity-80">
             <svg width="24" height="24" viewBox="0 0 40 40" fill="none"><path d="M20 2.5C21.5 8 25 13 31.5 15C25 17 21.5 22 20 27.5C18.5 22 15 17 8.5 15C15 13 18.5 8 20 2.5Z" fill="#FABD20"/></svg>
           </div>
-          <div class="tag mb-3" style="background:rgba(255,255,255,0.2);color:white;">Parents &amp; staff</div>
+          <div class="tag mb-3" style="background:rgba(26,16,53,0.22);color:white;">Parents &amp; staff</div>
           <h3 class="font-display font-black text-xl text-white mb-1">Intervention plan</h3>
-          <p class="text-white/75 text-sm mb-4">For parents &amp; education staff to implement</p>
+          <p class="text-white text-sm mb-4">For parents &amp; education staff to implement</p>
           <div class="flex items-end gap-2">
             <span class="font-display font-black text-4xl text-white" style="letter-spacing:-0.04em;">£60</span>
-            <span class="text-white/70 mb-2 text-sm">one-off</span>
+            <span class="text-white mb-2 text-sm">one-off</span>
           </div>
         </div>
         <!-- Body -->
@@ -1035,7 +1035,7 @@
           <div class="float-2 absolute top-4 right-4 opacity-80">
             <svg width="28" height="28" viewBox="0 0 40 40" fill="none"><path d="M20 2.5C21.5 8 25 13 31.5 15C25 17 21.5 22 20 27.5C18.5 22 15 17 8.5 15C15 13 18.5 8 20 2.5Z" fill="#F0A800"/></svg>
           </div>
-          <div class="tag mb-3" style="background:rgba(250,189,32,0.25);color:#8A5A00;">Ongoing support</div>
+          <div class="tag mb-3" style="background:rgba(250,189,32,0.25);color:#7F5200;">Ongoing support</div>
           <h3 class="font-display font-black text-xl text-ink-900 mb-1">Therapy sessions</h3>
           <p class="text-ink-500 text-sm mb-4">1:1 sessions tailored to your child's goals</p>
           <div class="flex items-end gap-2">
@@ -1090,101 +1090,101 @@
         </summary>
         <div class="p-4 md:p-5">
           <p class="text-ink-400 text-xs mb-3 md:hidden" style="font-family:'Playpen Sans',sans-serif;">Swipe the table sideways to compare →</p>
-          <div class="overflow-x-auto rounded-2xl" style="border:1px solid #F0ECFA;">
+          <div class="overflow-x-auto rounded-2xl" style="border:1px solid #F0ECFA;" role="region" aria-label="Compare packages" tabindex="0">
         <table class="cmp-table">
           <thead>
-            <tr style="background:linear-gradient(140deg,#7B45F0,#9A78F5);">
-              <th class="text-left text-white font-display font-bold" style="width:36%;">What's included</th>
-              <th class="text-white font-display font-bold text-center">Initial<br>consultation</th>
-              <th class="text-white font-display font-bold text-center" style="background:rgba(255,255,255,0.12);">Assessment<br>package</th>
-              <th class="text-white font-display font-bold text-center">Intervention<br>plan</th>
-              <th class="text-white font-display font-bold text-center">Therapy<br>sessions</th>
+            <tr style="background:linear-gradient(140deg,#6A2EE0,#7B45F0);">
+              <th scope="col" class="text-left text-white font-display font-bold" style="width:36%;">What's included</th>
+              <th scope="col" class="text-white font-display font-bold text-center">Initial<br>consultation</th>
+              <th scope="col" class="text-white font-display font-bold text-center" style="background:rgba(26,16,53,0.16);">Assessment<br>package</th>
+              <th scope="col" class="text-white font-display font-bold text-center">Intervention<br>plan</th>
+              <th scope="col" class="text-white font-display font-bold text-center">Therapy<br>sessions</th>
             </tr>
           </thead>
           <tbody>
             <tr style="background:#F7F2FF;">
-              <td class="cmp-feat" style="color:#1A1035;font-weight:800;">Price</td>
+              <th scope="row" class="cmp-feat" style="color:#1A1035;font-weight:800;">Price</th>
               <td class="cmp-cell" style="font-weight:700;color:#1A1035;">Free</td>
               <td class="cmp-cell cmp-col-pop" style="font-weight:700;color:#1A1035;">£165</td>
               <td class="cmp-cell" style="font-weight:700;color:#1A1035;">£60</td>
               <td class="cmp-cell" style="font-weight:700;color:#1A1035;">On enquiry</td>
             </tr>
             <tr>
-              <td class="cmp-feat">Informal chat about your concerns &amp; questions</td>
-              <td class="cmp-cell"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
-              <td class="cmp-cell cmp-col-pop"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
+              <th scope="row" class="cmp-feat">Informal chat about your concerns &amp; questions</th>
+              <td class="cmp-cell"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <td class="cmp-cell cmp-col-pop"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
             </tr>
             <tr style="background:#FCFBFF;">
-              <td class="cmp-feat">Advice on the right next step for your child</td>
-              <td class="cmp-cell"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
-              <td class="cmp-cell cmp-col-pop"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
+              <th scope="row" class="cmp-feat">Advice on the right next step for your child</th>
+              <td class="cmp-cell"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <td class="cmp-cell cmp-col-pop"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
             </tr>
             <tr>
-              <td class="cmp-feat">Case history taken with parents</td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell cmp-col-pop"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
+              <th scope="row" class="cmp-feat">Case history taken with parents</th>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell cmp-col-pop"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
             </tr>
             <tr style="background:#FCFBFF;">
-              <td class="cmp-feat">Assessment of your child's strengths &amp; needs</td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell cmp-col-pop"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
+              <th scope="row" class="cmp-feat">Assessment of your child's strengths &amp; needs</th>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell cmp-col-pop"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
             </tr>
             <tr>
-              <td class="cmp-feat">Written summary of findings</td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell cmp-col-pop"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
+              <th scope="row" class="cmp-feat">Written summary of findings</th>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell cmp-col-pop"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
             </tr>
             <tr style="background:#FCFBFF;">
-              <td class="cmp-feat">Strategies to support communication</td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell cmp-col-pop"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
-              <td class="cmp-cell"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
-              <td class="cmp-cell"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <th scope="row" class="cmp-feat">Strategies to support communication</th>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell cmp-col-pop"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <td class="cmp-cell"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <td class="cmp-cell"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
             </tr>
             <tr>
-              <td class="cmp-feat">Personalised communication goals</td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell cmp-col-pop"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
-              <td class="cmp-cell"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <th scope="row" class="cmp-feat">Personalised communication goals</th>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell cmp-col-pop"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <td class="cmp-cell"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
             </tr>
             <tr style="background:#FCFBFF;">
-              <td class="cmp-feat">Written plan for parents / education staff</td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell cmp-col-pop"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
+              <th scope="row" class="cmp-feat">Written plan for parents / education staff</th>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell cmp-col-pop"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
             </tr>
             <tr>
-              <td class="cmp-feat">Guidance for caregivers on delivering it</td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell cmp-col-pop"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
+              <th scope="row" class="cmp-feat">Guidance for caregivers on delivering it</th>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell cmp-col-pop"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
             </tr>
             <tr style="background:#FCFBFF;">
-              <td class="cmp-feat">Ongoing 1:1 therapy sessions</td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell cmp-col-pop"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <th scope="row" class="cmp-feat">Ongoing 1:1 therapy sessions</th>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell cmp-col-pop"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
             </tr>
             <tr>
-              <td class="cmp-feat">Sessions built around your child's interests</td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell cmp-col-pop"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell"><span class="cmp-no">–</span></td>
-              <td class="cmp-cell"><span class="cmp-yes"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
+              <th scope="row" class="cmp-feat">Sessions built around your child's interests</th>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell cmp-col-pop"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell"><span class="cmp-no"><span class="sr-only">Not included</span><span aria-hidden="true">–</span></span></td>
+              <td class="cmp-cell"><span class="cmp-yes"><span class="sr-only">Included</span><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 6L5 9L10 3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></td>
             </tr>
           </tbody>
         </table>
@@ -1359,7 +1359,7 @@
       <h2 style="font-family:'Playpen Sans',sans-serif;font-size:clamp(1.75rem,4vw,2.75rem);font-weight:800;color:#1A1035;letter-spacing:-0.03em;line-height:1.15;">
         Small Steps. <span style="color:#7B45F0;">Big Breakthroughs.</span>
       </h2>
-      <p style="font-family:'Inter',sans-serif;font-size:0.95rem;color:#8A84B4;margin-top:0.75rem;line-height:1.6;">Don't just take our word for it.</p>
+      <p style="font-family:'Inter',sans-serif;font-size:0.95rem;color:#6B64A0;margin-top:0.75rem;line-height:1.6;">Don't just take our word for it.</p>
     </div>
 
     <!-- Carousel track wrapper -->
@@ -1380,16 +1380,16 @@
             </div>
             <!-- Stars -->
             <div class="flex gap-0.5">
-              <span style="color:#FABD20;font-size:1rem;">★★★★★</span>
+              <span role="img" aria-label="5 out of 5 stars" style="color:#FABD20;font-size:1rem;">★★★★★</span>
             </div>
             <p style="font-family:'Inter',sans-serif;font-size:0.9rem;line-height:1.75;color:#38307A;">
               "We had a 7-year-old in our class who barely spoke during circle time. After just a few months working with Communication Ladder, she's confidently raising her hand and making friends. The strategies shared with us as teachers made all the difference."
             </p>
             <div class="flex items-center gap-3 mt-auto pt-3 border-t border-purple-100">
-              <div class="w-10 h-10 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0" style="background:linear-gradient(135deg,#7B45F0,#9A78F5);font-family:'Playpen Sans',sans-serif;">MS</div>
+              <div class="w-10 h-10 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0" style="background:linear-gradient(135deg,#6A2EE0,#7B45F0);font-family:'Playpen Sans',sans-serif;">MS</div>
               <div>
                 <p style="font-family:'Playpen Sans',sans-serif;font-weight:700;font-size:0.85rem;color:#1A1035;">Miss Sarah</p>
-                <p style="font-family:'Inter',sans-serif;font-size:0.75rem;color:#8A84B4;">Year 2 Teacher · Child aged 7</p>
+                <p style="font-family:'Inter',sans-serif;font-size:0.75rem;color:#6B64A0;">Year 2 Teacher · Child aged 7</p>
               </div>
             </div>
           </div>
@@ -1401,16 +1401,16 @@
               <svg width="28" height="22" viewBox="0 0 36 28" fill="none"><path d="M0 28V17.6C0 7.73 6.13 2.13 18.4 0l1.6 3.04C13.33 4.48 10.13 7.6 9.6 12H16V28H0ZM20 28V17.6C20 7.73 26.13 2.13 38.4 0L40 3.04C33.33 4.48 30.13 7.6 29.6 12H36V28H20Z" fill="#F0A800"/></svg>
             </div>
             <div class="flex gap-0.5">
-              <span style="color:#FABD20;font-size:1rem;">★★★★★</span>
+              <span role="img" aria-label="5 out of 5 stars" style="color:#FABD20;font-size:1rem;">★★★★★</span>
             </div>
             <p style="font-family:'Inter',sans-serif;font-size:0.9rem;line-height:1.75;color:#5A5298;">
               "As a home-educating mum, I was nervous about finding the right support for my 4-year-old. The sessions fit perfectly around our schedule and I feel so involved-I know exactly what to practise at home. His vocabulary has genuinely exploded!"
             </p>
             <div class="flex items-center gap-3 mt-auto pt-3 border-t border-gold-200">
-              <div class="w-10 h-10 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0" style="background:linear-gradient(135deg,#FABD20,#F0A800);font-family:'Playpen Sans',sans-serif;">RJ</div>
+              <div class="w-10 h-10 rounded-full flex items-center justify-center text-ink-900 text-sm font-bold flex-shrink-0" style="background:linear-gradient(135deg,#FABD20,#F0A800);font-family:'Playpen Sans',sans-serif;">RJ</div>
               <div>
                 <p style="font-family:'Playpen Sans',sans-serif;font-weight:700;font-size:0.85rem;color:#1A1035;">Rebecca J.</p>
-                <p style="font-family:'Inter',sans-serif;font-size:0.75rem;color:#8A84B4;">Home-Ed Parent · Child aged 4</p>
+                <p style="font-family:'Inter',sans-serif;font-size:0.75rem;color:#6B64A0;">Home-Ed Parent · Child aged 4</p>
               </div>
             </div>
           </div>
@@ -1422,16 +1422,16 @@
               <svg width="28" height="22" viewBox="0 0 36 28" fill="none"><path d="M0 28V17.6C0 7.73 6.13 2.13 18.4 0l1.6 3.04C13.33 4.48 10.13 7.6 9.6 12H16V28H0ZM20 28V17.6C20 7.73 26.13 2.13 38.4 0L40 3.04C33.33 4.48 30.13 7.6 29.6 12H36V28H20Z" fill="#34D399"/></svg>
             </div>
             <div class="flex gap-0.5">
-              <span style="color:#FABD20;font-size:1rem;">★★★★★</span>
+              <span role="img" aria-label="5 out of 5 stars" style="color:#FABD20;font-size:1rem;">★★★★★</span>
             </div>
             <p style="font-family:'Inter',sans-serif;font-size:0.9rem;line-height:1.75;color:#1A1035;">
               "My 10-year-old struggled with being understood at secondary school. Communication Ladder gave him tools to slow down, structure his thoughts, and speak clearly. His confidence has soared-he even gave a talk in assembly last month!"
             </p>
             <div class="flex items-center gap-3 mt-auto pt-3" style="border-top:1.5px solid rgba(52,211,153,0.2);">
-              <div class="w-10 h-10 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0" style="background:linear-gradient(135deg,#34D399,#059669);font-family:'Playpen Sans',sans-serif;">TM</div>
+              <div class="w-10 h-10 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0" style="background:linear-gradient(135deg,#047857,#065F46);font-family:'Playpen Sans',sans-serif;">TM</div>
               <div>
                 <p style="font-family:'Playpen Sans',sans-serif;font-weight:700;font-size:0.85rem;color:#1A1035;">Tom M.</p>
-                <p style="font-family:'Inter',sans-serif;font-size:0.75rem;color:#8A84B4;">Parent · Child aged 10</p>
+                <p style="font-family:'Inter',sans-serif;font-size:0.75rem;color:#6B64A0;">Parent · Child aged 10</p>
               </div>
             </div>
           </div>
@@ -1443,16 +1443,16 @@
               <svg width="28" height="22" viewBox="0 0 36 28" fill="none"><path d="M0 28V17.6C0 7.73 6.13 2.13 18.4 0l1.6 3.04C13.33 4.48 10.13 7.6 9.6 12H16V28H0ZM20 28V17.6C20 7.73 26.13 2.13 38.4 0L40 3.04C33.33 4.48 30.13 7.6 29.6 12H36V28H20Z" fill="#F472B6"/></svg>
             </div>
             <div class="flex gap-0.5">
-              <span style="color:#FABD20;font-size:1rem;">★★★★★</span>
+              <span role="img" aria-label="5 out of 5 stars" style="color:#FABD20;font-size:1rem;">★★★★★</span>
             </div>
             <p style="font-family:'Inter',sans-serif;font-size:0.9rem;line-height:1.75;color:#1A1035;">
               "As a SENCO, finding a therapist who truly collaborates with schools is rare. She joined our EHCP review, explained goals in plain language, and gave us visual supports we could use in the classroom immediately. Brilliant partnership."
             </p>
             <div class="flex items-center gap-3 mt-auto pt-3" style="border-top:1.5px solid rgba(244,114,182,0.18);">
-              <div class="w-10 h-10 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0" style="background:linear-gradient(135deg,#F472B6,#DB2777);font-family:'Playpen Sans',sans-serif;">LP</div>
+              <div class="w-10 h-10 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0" style="background:linear-gradient(135deg,#DB2777,#BE185D);font-family:'Playpen Sans',sans-serif;">LP</div>
               <div>
                 <p style="font-family:'Playpen Sans',sans-serif;font-weight:700;font-size:0.85rem;color:#1A1035;">Laura P.</p>
-                <p style="font-family:'Inter',sans-serif;font-size:0.75rem;color:#8A84B4;">SENCO · Child aged 6</p>
+                <p style="font-family:'Inter',sans-serif;font-size:0.75rem;color:#6B64A0;">SENCO · Child aged 6</p>
               </div>
             </div>
           </div>
@@ -1464,16 +1464,16 @@
               <svg width="28" height="22" viewBox="0 0 36 28" fill="none"><path d="M0 28V17.6C0 7.73 6.13 2.13 18.4 0l1.6 3.04C13.33 4.48 10.13 7.6 9.6 12H16V28H0ZM20 28V17.6C20 7.73 26.13 2.13 38.4 0L40 3.04C33.33 4.48 30.13 7.6 29.6 12H36V28H20Z" fill="#3B82F6"/></svg>
             </div>
             <div class="flex gap-0.5">
-              <span style="color:#FABD20;font-size:1rem;">★★★★★</span>
+              <span role="img" aria-label="5 out of 5 stars" style="color:#FABD20;font-size:1rem;">★★★★★</span>
             </div>
             <p style="font-family:'Inter',sans-serif;font-size:0.9rem;line-height:1.75;color:#1A1035;">
               "We home educate our autistic 8-year-old and needed flexible, neuroaffirming support. Every session is joyful and child-led. We've seen huge growth in how he requests things and handles transitions. I can't recommend this enough."
             </p>
             <div class="flex items-center gap-3 mt-auto pt-3" style="border-top:1.5px solid rgba(147,197,253,0.3);">
-              <div class="w-10 h-10 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0" style="background:linear-gradient(135deg,#60A5FA,#2563EB);font-family:'Playpen Sans',sans-serif;">AK</div>
+              <div class="w-10 h-10 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0" style="background:linear-gradient(135deg,#2563EB,#1D4ED8);font-family:'Playpen Sans',sans-serif;">AK</div>
               <div>
                 <p style="font-family:'Playpen Sans',sans-serif;font-weight:700;font-size:0.85rem;color:#1A1035;">Aisha K.</p>
-                <p style="font-family:'Inter',sans-serif;font-size:0.75rem;color:#8A84B4;">Home-Ed Parent · Child aged 8</p>
+                <p style="font-family:'Inter',sans-serif;font-size:0.75rem;color:#6B64A0;">Home-Ed Parent · Child aged 8</p>
               </div>
             </div>
           </div>
@@ -1485,16 +1485,16 @@
               <svg width="28" height="22" viewBox="0 0 36 28" fill="none"><path d="M0 28V17.6C0 7.73 6.13 2.13 18.4 0l1.6 3.04C13.33 4.48 10.13 7.6 9.6 12H16V28H0ZM20 28V17.6C20 7.73 26.13 2.13 38.4 0L40 3.04C33.33 4.48 30.13 7.6 29.6 12H36V28H20Z" fill="#C084FC"/></svg>
             </div>
             <div class="flex gap-0.5">
-              <span style="color:#FABD20;font-size:1rem;">★★★★★</span>
+              <span role="img" aria-label="5 out of 5 stars" style="color:#FABD20;font-size:1rem;">★★★★★</span>
             </div>
             <p style="font-family:'Inter',sans-serif;font-size:0.9rem;line-height:1.75;color:#1A1035;">
               "Our 3-year-old was not talking at all and we were beside ourselves. Within weeks we had a clear plan and our daughter started signing and then babbling. She's now producing first words!"
             </p>
             <div class="flex items-center gap-3 mt-auto pt-3" style="border-top:1.5px solid rgba(192,132,252,0.22);">
-              <div class="w-10 h-10 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0" style="background:linear-gradient(135deg,#C084FC,#9333EA);font-family:'Playpen Sans',sans-serif;">PH</div>
+              <div class="w-10 h-10 rounded-full flex items-center justify-center text-white text-sm font-bold flex-shrink-0" style="background:linear-gradient(135deg,#9333EA,#7E22CE);font-family:'Playpen Sans',sans-serif;">PH</div>
               <div>
                 <p style="font-family:'Playpen Sans',sans-serif;font-weight:700;font-size:0.85rem;color:#1A1035;">Priya H.</p>
-                <p style="font-family:'Inter',sans-serif;font-size:0.75rem;color:#8A84B4;">Parent · Child aged 3</p>
+                <p style="font-family:'Inter',sans-serif;font-size:0.75rem;color:#6B64A0;">Parent · Child aged 3</p>
               </div>
             </div>
           </div>
@@ -1505,12 +1505,12 @@
 
     <!-- Dot indicators -->
     <div id="tDots" class="flex justify-center gap-2 mt-8">
-      <button class="tdot w-2.5 h-2.5 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-400" data-idx="0" style="background:#7B45F0;transform:scale(1.3);"></button>
-      <button class="tdot w-2.5 h-2.5 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-400" data-idx="1" style="background:#BDA8FF;"></button>
-      <button class="tdot w-2.5 h-2.5 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-400" data-idx="2" style="background:#BDA8FF;"></button>
-      <button class="tdot w-2.5 h-2.5 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-400" data-idx="3" style="background:#BDA8FF;"></button>
-      <button class="tdot w-2.5 h-2.5 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-400" data-idx="4" style="background:#BDA8FF;"></button>
-      <button class="tdot w-2.5 h-2.5 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-400" data-idx="5" style="background:#BDA8FF;"></button>
+      <button class="tdot w-2.5 h-2.5 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-400" data-idx="0" aria-label="Go to review 1" style="background:#7B45F0;transform:scale(1.3);"></button>
+      <button class="tdot w-2.5 h-2.5 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-400" data-idx="1" aria-label="Go to review 2" style="background:#BDA8FF;"></button>
+      <button class="tdot w-2.5 h-2.5 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-400" data-idx="2" aria-label="Go to review 3" style="background:#BDA8FF;"></button>
+      <button class="tdot w-2.5 h-2.5 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-400" data-idx="3" aria-label="Go to review 4" style="background:#BDA8FF;"></button>
+      <button class="tdot w-2.5 h-2.5 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-400" data-idx="4" aria-label="Go to review 5" style="background:#BDA8FF;"></button>
+      <button class="tdot w-2.5 h-2.5 rounded-full transition-all duration-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-purple-400" data-idx="5" aria-label="Go to review 6" style="background:#BDA8FF;"></button>
     </div>
   </div>
 </section>
@@ -1537,7 +1537,7 @@
 
   // Clone cards for seamless infinite scroll
   const cards = Array.from(track.children);
-  cards.forEach(c => track.appendChild(c.cloneNode(true)));
+  cards.forEach(c => { const copy = c.cloneNode(true); copy.setAttribute('aria-hidden', 'true'); track.appendChild(copy); });
 
   let offset = 0;
   let isPaused = false;
@@ -1660,23 +1660,23 @@
 
         <div class="grid md:grid-cols-2 gap-5 mb-5">
           <div>
-            <label class="block text-sm font-semibold text-ink-700 mb-2" style="font-family:'Playpen Sans',sans-serif;">Your name</label>
-            <input type="text" name="name" placeholder="Jane Smith" class="form-input" required />
+            <label for="cf-name" class="block text-sm font-semibold text-ink-700 mb-2" style="font-family:'Playpen Sans',sans-serif;">Your name</label>
+            <input type="text" id="cf-name" autocomplete="name" name="name" placeholder="Jane Smith" class="form-input" required />
           </div>
           <div>
-            <label class="block text-sm font-semibold text-ink-700 mb-2" style="font-family:'Playpen Sans',sans-serif;">Email address</label>
-            <input type="email" name="email" placeholder="jane@example.com" class="form-input" required />
+            <label for="cf-email" class="block text-sm font-semibold text-ink-700 mb-2" style="font-family:'Playpen Sans',sans-serif;">Email address</label>
+            <input type="email" id="cf-email" autocomplete="email" name="email" placeholder="jane@example.com" class="form-input" required />
           </div>
         </div>
 
         <div class="grid md:grid-cols-2 gap-5 mb-5">
           <div>
-            <label class="block text-sm font-semibold text-ink-700 mb-2" style="font-family:'Playpen Sans',sans-serif;">Child's age</label>
-            <input type="text" name="child_age" placeholder="e.g. 4 years old" class="form-input" />
+            <label for="cf-child_age" class="block text-sm font-semibold text-ink-700 mb-2" style="font-family:'Playpen Sans',sans-serif;">Child's age</label>
+            <input type="text" id="cf-child_age" name="child_age" placeholder="e.g. 4 years old" class="form-input" />
           </div>
           <div>
-            <label class="block text-sm font-semibold text-ink-700 mb-2" style="font-family:'Playpen Sans',sans-serif;">I'm interested in</label>
-            <select name="service" class="form-input" style="cursor:pointer;">
+            <label for="cf-service" class="block text-sm font-semibold text-ink-700 mb-2" style="font-family:'Playpen Sans',sans-serif;">I'm interested in</label>
+            <select id="cf-service" name="service" class="form-input" style="cursor:pointer;">
               <option value="">Select a service...</option>
               <option>Initial consultation (free)</option>
               <option>Assessment package (£165)</option>
@@ -1688,8 +1688,8 @@
         </div>
 
         <div class="mb-6">
-          <label class="block text-sm font-semibold text-ink-700 mb-2" style="font-family:'Playpen Sans',sans-serif;">Tell us about your child's needs</label>
-          <textarea name="message" placeholder="Please share a brief description of your concerns and what you'd like support with..." class="form-input"></textarea>
+          <label for="cf-message" class="block text-sm font-semibold text-ink-700 mb-2" style="font-family:'Playpen Sans',sans-serif;">Tell us about your child's needs</label>
+          <textarea id="cf-message" name="message" placeholder="Please share a brief description of your concerns and what you'd like support with..." class="form-input"></textarea>
         </div>
 
         <div id="submit-wrap" style="position:relative;">
@@ -1705,7 +1705,7 @@
         </div>
 
         <!-- Success state -->
-        <div id="success-msg" class="hidden mt-4 text-center py-4 px-6 rounded-3xl" style="background:#EDE6FF;">
+        <div id="success-msg" role="status" class="hidden mt-4 text-center py-4 px-6 rounded-3xl" style="background:#EDE6FF;">
           <div class="font-display font-bold text-purple-600 text-lg">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" style="display:inline;margin-right:6px;vertical-align:middle;"><path d="M22 11.08V12a10 10 0 11-5.93-9.14" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 4L12 14.01l-3-3" stroke="#7B45F0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
             Message sent! We'll be in touch within 24 hours.
@@ -1713,7 +1713,7 @@
         </div>
 
         <!-- Error state -->
-        <div id="error-msg" class="hidden mt-4 text-center py-4 px-6 rounded-3xl" style="background:#FFF0F0;border:1px solid #FFCCCC;">
+        <div id="error-msg" role="alert" class="hidden mt-4 text-center py-4 px-6 rounded-3xl" style="background:#FFF0F0;border:1px solid #FFCCCC;">
           <div class="font-display font-bold text-red-600 text-base">
             Something went wrong. Please email us directly at
             <a href="mailto:contact.communicationladder@gmail.com" style="text-decoration:underline;">contact.communicationladder@gmail.com</a>
@@ -1745,7 +1745,7 @@
         <p class="text-ink-500 text-sm leading-relaxed">Expert speech and language therapy for children aged 2–11. Greater Manchester &amp; online.</p>
         <div class="flex gap-2 mt-5">
           <span class="tag" style="background:#EDE6FF;color:#6A2EE0;">HCPC Registered</span>
-          <span class="tag" style="background:#FFF8DC;color:#D48F00;">BSc Qualified</span>
+          <span class="tag" style="background:#FFF8DC;color:#7F5200;">BSc Qualified</span>
         </div>
       </div>
 
@@ -1804,6 +1804,7 @@
   let menuOpen = false;
   toggle.addEventListener('click', () => {
     menuOpen = !menuOpen;
+    toggle.setAttribute('aria-expanded', menuOpen);
     if (menuOpen) {
       mobileMenu.classList.remove('hidden-menu');
       mobileMenu.classList.add('visible-menu');
@@ -1814,6 +1815,7 @@
   });
   function closeMobileMenu() {
     menuOpen = false;
+    toggle.setAttribute('aria-expanded', 'false');
     mobileMenu.classList.remove('visible-menu');
     mobileMenu.classList.add('hidden-menu');
   }
